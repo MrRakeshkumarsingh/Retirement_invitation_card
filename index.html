@@ -3,16 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Retirement Celebration – Mr. Rakesh Kumar Singh</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Tiro+Devanagari+Hindi&display=swap">
+<title>Retirement Celebration – Style Options</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Lora:ital,wght@0,500;0,700;1,500&family=Great+Vibes&family=Tiro+Devanagari+Hindi&display=swap">
 <style>
-:root{--pop:#C2185B;--bg:#FFF4DA;--bg2:#FFDDA0;--ink:#5B1233;--gold:#8A5A00;--card:#FFFBEF;--btn:#B3124F;--btnink:#FFFFFF;--gate:#7A1238;--gateink:#FFF4DA;--gateln:#FFC857;
+:root{--f:'Cormorant Garamond',Georgia,serif;--fh:'Cormorant Garamond',Georgia,serif;--r1:#FFE9A8;--r2:#D9A21B;
+--pop:#C2185B;--bg:#FFF4DA;--bg2:#FFDDA0;--ink:#5B1233;--gold:#8A5A00;--card:#FFFBEF;--btn:#B3124F;--btnink:#FFFFFF;--gate:#7A1238;--gateink:#FFF4DA;--gateln:#FFC857;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--pop:#FF8AB3;--bg:#2A0E11;--bg2:#1E0A0C;--ink:#F3E6C8;--gold:#D9B45A;--card:#3A1519;--btn:#D9B45A;--btnink:#2A0E11}}
-:root[data-theme="dark"]{--pop:#FF8AB3;--bg:#2A0E11;--bg2:#1E0A0C;--ink:#F3E6C8;--gold:#D9B45A;--card:#3A1519;--btn:#D9B45A;--btnink:#2A0E11}
+:root[data-c="navy"]{--pop:#1B2A5C;--bg:#FFFDF6;--bg2:#F3E7C4;--ink:#141C3A;--gold:#8A6A12;--card:#FFFFFF;--btn:#1B2A5C;--btnink:#FFFFFF;--gate:#14214F;--gateink:#FFF8E1;--gateln:#E0B84C}
+:root[data-c="sky"]{--pop:#0B6FA4;--bg:#FFFFFF;--bg2:#D6ECFA;--ink:#1F2D3A;--gold:#4F6D85;--card:#F4FAFE;--btn:#0B6FA4;--btnink:#FFFFFF;--gate:#1F6FA8;--gateink:#FFFFFF;--gateln:#BFE3F7;--r1:#F4F8FB;--r2:#9FB3C3}
+:root[data-c="green"]{--pop:#0F6B4F;--bg:#FBFFF8;--bg2:#D9EFD9;--ink:#123325;--gold:#7A5C10;--card:#FFFFFF;--btn:#0F6B4F;--btnink:#FFFFFF;--gate:#0B4D3A;--gateink:#FFF8E1;--gateln:#E0B84C}
+:root[data-c="purple"]{--pop:#6A2C91;--bg:#FFFBFF;--bg2:#EBDDF6;--ink:#2B1240;--gold:#7A5C10;--card:#FFFFFF;--btn:#6A2C91;--btnink:#FFFFFF;--gate:#4B1D6B;--gateink:#FFFFFF;--gateln:#E0B84C}
+:root[data-f="playfair"]{--f:'Playfair Display',Georgia,serif;--fh:'Playfair Display',Georgia,serif}
+:root[data-f="lora"]{--f:'Lora',Georgia,serif;--fh:'Lora',Georgia,serif}
+:root[data-f="script"]{--f:'Lora',Georgia,serif;--fh:'Great Vibes','Lora',cursive}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-size:20px;text-align:center;background-image:radial-gradient(ellipse at top,var(--bg) 0%,var(--bg2) 100%);min-height:100vh}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:20px;text-align:center;background-image:radial-gradient(ellipse at top,var(--bg) 0%,var(--bg2) 100%);min-height:100vh}
 body.locked{overflow:hidden;height:100vh}
 section{max-width:520px;margin:0 auto;padding:44px 24px}
 .frame{border:5px double var(--gold);margin:16px;padding:8px 0}
@@ -32,7 +38,7 @@ h2{font-size:24px;letter-spacing:3px;text-transform:uppercase;margin:0 0 18px;co
 .card small{font-size:16px;letter-spacing:3px;text-transform:uppercase;color:var(--gold)}
 .card strong{font-size:32px;line-height:1.15}
 .hint{font-size:17px;font-style:italic;color:var(--gold)}
-.btn{display:inline-block;margin:6px;padding:13px 24px;background:var(--btn);color:var(--btnink);font:700 19px 'Cormorant Garamond',Georgia,serif;letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.btn{display:inline-block;margin:6px;padding:13px 24px;background:var(--btn);color:var(--btnink);font:700 19px var(--f);letter-spacing:2px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .small{font-size:18px;letter-spacing:2px}
 #gate{position:fixed;inset:0;z-index:20;display:flex;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -46,9 +52,9 @@ h2{font-size:24px;letter-spacing:3px;text-transform:uppercase;margin:0 0 18px;co
 .fade{opacity:1;transform:none;transition:opacity .9s,transform .9s}
 .js .fade{opacity:0;transform:translateY(24px)}
 .js .fade.in{opacity:1;transform:none}
-.card:nth-child(4n+1){border-top:7px solid #E91E63}.card:nth-child(4n+2){border-top:7px solid #FFB300}.card:nth-child(4n+3){border-top:7px solid #26A69A}.card:nth-child(4n+4){border-top:7px solid #7E57C2}
+.card:nth-child(4n+1){border-top:7px solid var(--pop)}.card:nth-child(4n+2){border-top:7px solid var(--r2)}.card:nth-child(4n+3){border-top:7px solid var(--gate)}.card:nth-child(4n+4){border-top:7px solid var(--gold)}
 .pull{max-width:340px;margin:0 auto}
-.rod{display:block;height:16px;border-radius:8px;background:linear-gradient(#FFE9A8,#D9A21B 55%,#FFE9A8);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.rod{display:block;height:16px;border-radius:8px;background:linear-gradient(var(--r1),var(--r2) 55%,var(--r1));box-shadow:0 2px 4px rgba(0,0,0,.25)}
 #pan{height:0;overflow:hidden;background:var(--card);border-left:2px solid var(--gold);border-right:2px solid var(--gold);margin:0 12px}
 #pan .in2{height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 #pan .big{font-size:112px;font-weight:700;line-height:1;color:var(--pop)}
@@ -71,6 +77,19 @@ h2{font-size:24px;letter-spacing:3px;text-transform:uppercase;margin:0 0 18px;co
 .bx span{font-size:19px;font-style:italic}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.g2 .bx{margin:0;justify-content:center;min-height:84px}
 .a{color:var(--pop);font-weight:700}
+h1,.name,.big,.legacy{font-family:var(--fh)}
+:root[data-f="script"] h1{text-transform:none;letter-spacing:1px;font-size:48px;font-weight:500}
+:root[data-f="script"] .name{font-size:54px;font-weight:500}
+:root[data-f="script"] .legacy{text-transform:none;letter-spacing:1px;font-size:38px;font-weight:500}
+:root[data-f="script"] .big{font-weight:500}
+:root[data-f="playfair"] h1{font-size:30px}
+:root[data-f="playfair"] .name{font-size:38px}
+.stb{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:40;background:#222;color:#fff;border:0;border-radius:24px;padding:11px 18px;font:700 16px system-ui,sans-serif;cursor:pointer}
+.stp{position:fixed;left:8px;right:8px;bottom:calc(66px + env(safe-area-inset-bottom,0px));z-index:40;background:#fff;color:#222;border:1px solid #ccc;border-radius:14px;padding:12px;font:15px system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:520px;margin:0 auto;text-align:left}
+.sr{margin-bottom:6px}.sr b{display:block;margin-bottom:6px}
+.ch{display:inline-flex;align-items:center;gap:6px;margin:0 6px 6px 0;padding:7px 11px;border:2px solid #bbb;border-radius:20px;background:#fff;color:#222;font:14px system-ui,sans-serif;cursor:pointer}
+.ch[aria-pressed="true"]{border-color:#111;background:#eee;font-weight:700}
+.ch i{width:14px;height:14px;border-radius:50%;display:inline-block}
 @media (prefers-reduced-motion:reduce){#gate .p,.fade{transition:none}.tassel{animation:none}}
 </style>
 </head>
@@ -101,7 +120,7 @@ h2{font-size:24px;letter-spacing:3px;text-transform:uppercase;margin:0 0 18px;co
 <div class="pull">
 <span class="rod"></span>
 <div id="pan"><div class="in2"><span class="it">Join us on</span><span class="big">6</span><span class="mo">January 2027</span><span class="it">Wednesday · 8:00 PM</span></div></div>
-<button id="pull" type="button" aria-label="Pull the tassel to reveal the date"><span class="rod"></span><svg class="tassel" width="36" height="72" viewBox="0 0 36 72" aria-hidden="true"><line x1="18" y1="0" x2="18" y2="18" stroke="#D9A21B" stroke-width="3"/><circle cx="18" cy="25" r="8" fill="#E91E63" stroke="#D9A21B" stroke-width="2"/><rect x="10" y="33" width="16" height="5" fill="#D9A21B"/><path d="M10 38h16l4 32H6z" fill="#E91E63"/></svg></button>
+<button id="pull" type="button" aria-label="Pull the tassel to reveal the date"><span class="rod"></span><svg class="tassel" width="36" height="72" viewBox="0 0 36 72" aria-hidden="true"><line x1="18" y1="0" x2="18" y2="18" style="stroke:var(--r2)" stroke-width="3"/><circle cx="18" cy="25" r="8" style="fill:var(--pop);stroke:var(--r2)" stroke-width="2"/><rect x="10" y="33" width="16" height="5" style="fill:var(--r2)"/><path d="M10 38h16l4 32H6z" style="fill:var(--pop)"/></svg></button>
 <p class="hint" id="ph">Pull the tassel down to reveal ↓</p>
 </div>
 </section>
@@ -164,6 +183,31 @@ h2{font-size:24px;letter-spacing:3px;text-transform:uppercase;margin:0 0 18px;co
 </div>
 </main>
 
+<button id="stb" class="stb" type="button" aria-expanded="false" aria-controls="stp">Style ✦</button>
+<div id="stp" class="stp" hidden>
+<div class="sr"><b>Colours</b><div id="cc"></div></div>
+<div class="sr"><b>Fonts</b><div id="ff"></div></div>
+</div>
+<script>
+(function(){
+var root=document.documentElement,stb=document.getElementById('stb'),stp=document.getElementById('stp');
+var C=[['red','Rose','#C2185B'],['navy','Navy &amp; Gold','#1B2A5C'],['sky','Sky Blue','#0B6FA4'],['green','Emerald','#0F6B4F'],['purple','Royal Purple','#6A2C91']];
+var F=[['cormorant','Garamond'],['playfair','Playfair'],['lora','Lora'],['script','Script']];
+root.dataset.c='red';root.dataset.f='cormorant';
+function build(id,list,key,sw){
+var box=document.getElementById(id);
+list.forEach(function(it){
+var b=document.createElement('button');b.type='button';b.className='ch';
+b.innerHTML=(sw?'<i style="background:'+it[2]+'"></i>':'')+it[sw?1:1];
+b.setAttribute('aria-pressed',root.dataset[key]===it[0]?'true':'false');
+b.addEventListener('click',function(){root.dataset[key]=it[0];[].forEach.call(box.children,function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');});
+box.appendChild(b);
+});
+}
+build('cc',C,'c',true);build('ff',F,'f',false);
+stb.addEventListener('click',function(){var o=stp.hidden;stp.hidden=!o;stb.setAttribute('aria-expanded',o?'true':'false');});
+})();
+</script>
 <script>
 document.documentElement.classList.add('js');
 var gate=document.getElementById('gate');
@@ -176,7 +220,8 @@ if('IntersectionObserver' in window){
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.15});
 els.forEach(function(e){io.observe(e);});
 }else{els.forEach(function(e){e.classList.add('in');});}
-function confetti(n){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=['#E91E63','#FFB300','#FF7043','#26A69A','#7E57C2','#FFD54F'];for(var i=0;i<n;i++){var e=document.createElement('i');e.className='pt';e.style.left=Math.random()*100+'vw';e.style.background=c[i%c.length];e.style.borderRadius=i%3?'2px':'50%';e.style.animationDuration=(3+Math.random()*3)+'s';e.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(e);(function(el){setTimeout(function(){el.remove();},8000);})(e);}}
+var CM={red:['#E91E63','#FFB300','#FF7043','#26A69A','#7E57C2','#FFD54F'],navy:['#1B2A5C','#E0B84C','#8FA3D8','#C9A23B','#3F51B5','#F3C969'],sky:['#29B6F6','#0288D1','#81D4FA','#90A4AE','#4FC3F7','#B3E5FC'],green:['#0F6B4F','#E0B84C','#66BB6A','#A5D6A7','#C9A23B','#2E7D32'],purple:['#6A2C91','#E0B84C','#BA68C8','#9575CD','#C9A23B','#CE93D8']};
+function confetti(n){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;var c=CM[document.documentElement.dataset.c]||CM.red;for(var i=0;i<n;i++){var e=document.createElement('i');e.className='pt';e.style.left=Math.random()*100+'vw';e.style.background=c[i%c.length];e.style.borderRadius=i%3?'2px':'50%';e.style.animationDuration=(3+Math.random()*3)+'s';e.style.animationDelay=(Math.random()*1.5)+'s';document.body.appendChild(e);(function(el){setTimeout(function(){el.remove();},8000);})(e);}}
 var pan=document.getElementById('pan'),hd=document.getElementById('pull'),ph=document.getElementById('ph'),H=250,cur=0,sy=0,sh=0,drag=false,mv=0;
 function setH(v,a){cur=Math.max(0,Math.min(H,v));pan.style.transition=a?'height .6s cubic-bezier(.2,.9,.3,1)':'none';pan.style.height=cur+'px';var full=cur>=H;hd.classList.toggle('done',cur>0);ph.textContent=full?'Save the date, see you there!':'Pull the tassel down to reveal ↓';}
 function fin(open){setH(open?H:0,true);if(open)confetti(60);}
